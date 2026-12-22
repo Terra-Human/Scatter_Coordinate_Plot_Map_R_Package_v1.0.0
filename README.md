@@ -1,5 +1,4 @@
-# Scatter Coordinate Plot Map R Package v1.0.0
-# ScatterCoordinatePlotMap
+# Scatter Coordinate Plot Map R Package
 
 ## Version 1.0.0 — Proprietary Source Release
 
