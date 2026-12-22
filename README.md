@@ -1,4 +1,4 @@
-# Scatter-Coordinate-Plot-Map-R-Package
+# Scatter Coordinate Plot Map R Package v1.0.0
 # Proprietary Software License
 
 **Copyright (c) 2026 Bhagwan Rekadwad. All rights reserved.**
