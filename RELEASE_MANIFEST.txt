@@ -1,0 +1,23 @@
+ScatterCoordinatePlotMap v1.0.0
+Proprietary source release
+Release date: 22 December 2026
+Copyright (c) 2026 Bhagwan Rekadwad
+
+                                             File
+              Documentation/INSTALLATION_GUIDE.md
+                  Documentation/README_Release.md
+                   Documentation/RELEASE_NOTES.md
+                      Documentation/USER_GUIDE.md
+                           LICENSE_PROPRIETARY.md
+     Source/ScatterCoordinatePlotMap_1.0.0.tar.gz
+ Source/ScatterCoordinatePlotMap_1.0.0_Source.zip
+                 Validation/R_CMD_CHECK_1.0.0.log
+ Size_Bytes
+       1236
+       1506
+       1245
+       2024
+       1546
+       8965
+      18515
+       2405
